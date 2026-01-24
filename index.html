@@ -61,6 +61,56 @@
       }
     }
     </script>
+    
+    <!-- FAQ Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a QR code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A QR (Quick Response) code is a two-dimensional barcode that can store URLs, text, contact info, and more. Scan it with your phone camera to access the encoded information instantly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I add a logo and still scan it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! Our generator uses high error correction (Level H), which allows up to 30% of the QR code to be covered while remaining scannable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the difference between PNG and SVG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PNG is a raster image - great for web and social media. SVG is a vector format - perfect for printing at any size without losing quality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, completely free! No sign-up required. Generate unlimited QR codes with custom colors, logos, and download instantly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What size should I use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For digital use (websites, emails): 256px is usually enough. For printing: use 512px or larger. The bigger the QR code, the easier it is to scan from a distance."
+          }
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>

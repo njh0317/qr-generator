@@ -144,6 +144,30 @@ export default function QRCodeGenerator() {
         </div>
       </div>
 
+      <section className="faq">
+        <h2>FAQ</h2>
+        <details>
+          <summary>What is a QR code?</summary>
+          <p>A QR (Quick Response) code is a two-dimensional barcode that can store URLs, text, contact info, and more. Scan it with your phone camera to access the encoded information instantly.</p>
+        </details>
+        <details>
+          <summary>Can I add a logo and still scan it?</summary>
+          <p>Yes! Our generator uses high error correction (Level H), which allows up to 30% of the QR code to be covered while remaining scannable.</p>
+        </details>
+        <details>
+          <summary>What's the difference between PNG and SVG?</summary>
+          <p>PNG is a raster image - great for web and social media. SVG is a vector format - perfect for printing at any size without losing quality.</p>
+        </details>
+        <details>
+          <summary>Is this free to use?</summary>
+          <p>Yes, completely free! No sign-up required. Generate unlimited QR codes with custom colors, logos, and download instantly.</p>
+        </details>
+        <details>
+          <summary>What size should I use?</summary>
+          <p>For digital use (websites, emails): 256px is usually enough. For printing: use 512px or larger. The bigger the QR code, the easier it is to scan from a distance.</p>
+        </details>
+      </section>
+
       <footer className="footer">
         © 2026 <a href="https://wisdomslab.com" target="_blank" rel="noopener noreferrer">wisdomslab.com</a>
       </footer>
